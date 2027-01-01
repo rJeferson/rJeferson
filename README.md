@@ -1,5 +1,5 @@
 <a href="https://curriculo.arsenontech.com.br/">
-  <img src="./assets/banner.png" width="100%" alt="Jeferson Ribeiro. Sites e landing pages feitos para converter. Web Designer, UI/UX, Front-end e WordPress.">
+  <img src="./banner.png" width="100%" alt="Jeferson Ribeiro. Sites e landing pages feitos para converter. Web Designer, UI/UX, Front-end e WordPress.">
 </a>
 
 <br>
@@ -11,9 +11,9 @@ Web Designer e Desenvolvedor Front-end na **Arsenon Tech**. Crio sites instituci
 Cuido do design e do código, então a ideia aprovada no layout chega inteira ao site.
 
 <p>
-  <a href="https://curriculo.arsenontech.com.br/"><img src="./assets/btn-portfolio.svg" height="44" alt="Ver portfólio completo"></a>
-  <a href="https://wa.me/5532988107264"><img src="./assets/btn-whatsapp.svg" height="44" alt="Conversar no WhatsApp"></a>
-  <a href="https://www.linkedin.com/in/jefersonribeirodev/"><img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>
+  <a href="https://curriculo.arsenontech.com.br/"><img src="./btn-portfolio.svg" height="44" alt="Ver portfólio completo"></a>
+  <a href="https://wa.me/5532988107264"><img src="./btn-whatsapp.svg" height="44" alt="Conversar no WhatsApp"></a>
+  <a href="https://www.linkedin.com/in/jefersonribeirodev/"><img src="./btn-linkedin.svg" height="44" alt="LinkedIn"></a>
 </p>
 
 ## O que eu faço
@@ -28,24 +28,24 @@ Cuido do design e do código, então a ideia aprovada no layout chega inteira ao
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://curriculo.arsenontech.com.br/"><img src="./assets/projeto-its-time.jpg" width="100%" alt="Página inicial do site It's Time Pro Painting"></a>
+      <a href="https://curriculo.arsenontech.com.br/"><img src="./projeto-its-time.jpg" width="100%" alt="Página inicial do site It's Time Pro Painting"></a>
       <br><b>It's Time Pro Painting</b>
       <br>Site institucional em inglês para empresa de pintura e acabamento.
     </td>
     <td width="50%" valign="top">
-      <a href="https://curriculo.arsenontech.com.br/"><img src="./assets/projeto-nutri-hair.jpg" width="100%" alt="Topo da landing page do Nutri Hair"></a>
+      <a href="https://curriculo.arsenontech.com.br/"><img src="./projeto-nutri-hair.jpg" width="100%" alt="Topo da landing page do Nutri Hair"></a>
       <br><b>Nutri Hair</b>
       <br>Landing page de vendas para suplemento capilar.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://curriculo.arsenontech.com.br/"><img src="./assets/projeto-direitos-voo.jpg" width="100%" alt="Topo da landing page sobre direitos do passageiro aéreo"></a>
+      <a href="https://curriculo.arsenontech.com.br/"><img src="./projeto-direitos-voo.jpg" width="100%" alt="Topo da landing page sobre direitos do passageiro aéreo"></a>
       <br><b>Gustavo Castro Advocacia</b>
       <br>Landing page sobre problemas com voo e bagagem.
     </td>
     <td width="50%" valign="top">
-      <a href="https://curriculo.arsenontech.com.br/"><img src="./assets/projeto-nacionalidade.jpg" width="100%" alt="Topo da landing page sobre nacionalidade portuguesa"></a>
+      <a href="https://curriculo.arsenontech.com.br/"><img src="./projeto-nacionalidade.jpg" width="100%" alt="Topo da landing page sobre nacionalidade portuguesa"></a>
       <br><b>Gustavo Castro Advocacia</b>
       <br>Landing page sobre nacionalidade portuguesa.
     </td>
@@ -58,7 +58,7 @@ Mais sites, landing pages e criativos no [meu portfólio](https://curriculo.arse
 
 ## Ferramentas
 
-<img src="./assets/stack.svg" width="100%" alt="Figma, Photoshop, Illustrator, HTML5, CSS3, JavaScript, React, Bootstrap, WordPress, Elementor, Git e GitHub">
+<img src="./stack.svg" width="100%" alt="Figma, Photoshop, Illustrator, HTML5, CSS3, JavaScript, React, Bootstrap, WordPress, Elementor, Git e GitHub">
 
 ## Formação
 

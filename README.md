@@ -29,29 +29,25 @@ Cuido do design e do código, então a ideia aprovada no layout chega inteira ao
   <tr>
     <td width="50%" valign="top">
       <a href="https://www.itstimepropainting.com/"><img src="./projeto-its-time.jpg" width="100%" alt="Página inicial do site It's Time Pro Painting"></a>
-      <br><a href="https://www.itstimepropainting.com/"><b>It's Time Pro Painting</b></a>
+      <br><b>It's Time Pro Painting</b>
       <br>Site institucional em inglês para empresa de pintura e acabamento.
-      <br><a href="https://www.itstimepropainting.com/">Ver site</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://nutrihair.arsenontech.com.br/"><img src="./projeto-nutri-hair.jpg" width="100%" alt="Topo da landing page do Nutri Hair"></a>
-      <br><a href="https://nutrihair.arsenontech.com.br/"><b>Nutri Hair</b></a>
+      <br><b>Nutri Hair</b>
       <br>Landing page de vendas para suplemento capilar.
-      <br><a href="https://nutrihair.arsenontech.com.br/">Ver site</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://gustavocastroadv.arsenontech.com.br/"><img src="./projeto-direitos-voo.jpg" width="100%" alt="Topo da landing page sobre direitos do passageiro aéreo"></a>
-      <br><a href="https://gustavocastroadv.arsenontech.com.br/"><b>Gustavo Castro Advocacia</b></a>
+      <br><b>Gustavo Castro Advocacia</b>
       <br>Landing page sobre problemas com voo e bagagem.
-      <br><a href="https://gustavocastroadv.arsenontech.com.br/">Ver site</a>
     </td>
     <td width="50%" valign="top">
-      <a href="https://curriculo.arsenontech.com.br/wp-content/uploads/2025/09/screencapture-lp-advocacia-arsenontech-br-2025-09-03-23_05_35.png"><img src="./projeto-nacionalidade.jpg" width="100%" alt="Topo da landing page sobre nacionalidade portuguesa"></a>
-      <br><a href="https://curriculo.arsenontech.com.br/wp-content/uploads/2025/09/screencapture-lp-advocacia-arsenontech-br-2025-09-03-23_05_35.png"><b>Gustavo Castro Advocacia</b></a>
+      <a href="https://curriculo.arsenontech.com.br/"><img src="./projeto-nacionalidade.jpg" width="100%" alt="Topo da landing page sobre nacionalidade portuguesa"></a>
+      <br><b>Gustavo Castro Advocacia</b>
       <br>Landing page sobre nacionalidade portuguesa (projeto encerrado).
-      <br><a href="https://curriculo.arsenontech.com.br/wp-content/uploads/2025/09/screencapture-lp-advocacia-arsenontech-br-2025-09-03-23_05_35.png">Ver página completa</a>
     </td>
   </tr>
 </table>
